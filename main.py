@@ -1,0 +1,2 @@
+print("Git - pierwszy projekt")
+
